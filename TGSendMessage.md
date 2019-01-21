@@ -1,4 +1,4 @@
-* **[TGBot](TGBot):[TGSendMessage](TGSendMessage)**
+* **[TGSendMessage](TGSendMessage)**
   * **Description**
       
       > Sends text messages to specified chatid.
