@@ -1,4 +1,4 @@
-**TGGetChatMembersCount**
+**[TGGetChatMembersCount](TGGetChatMembersCount)**
 * **Description**
     > Function to get the number of members in a chat
 * **Parameters**
