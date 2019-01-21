@@ -1,4 +1,4 @@
-* **[TGBot](TGBot):[TGConnect](TGConnect)(const token[])**
+* **[TGConnect](TGConnect)**
   
   * **Parameters**
     * `const token[]` - telegram bot token as string literal
