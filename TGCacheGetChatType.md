@@ -19,5 +19,5 @@
 	}
 	```
 * **Notes**
-    > This function is only usable in callbacks.
-    > Type of chat can be either be “private”, “group”, “supergroup” or “channel”
+    * > This function is only usable in callbacks.
+    * > Type of chat can be either be “private”, “group”, “supergroup” or “channel”
