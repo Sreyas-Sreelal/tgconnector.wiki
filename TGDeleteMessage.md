@@ -1,7 +1,7 @@
 **[TGDeleteMessage](TGDeleteMessage)**
   * **Description**
       
-      > Deletes a specified message in a chat with the following limitations:
+      > Deletes a specified message in a chat
    
   * **Parameters**
       * [TGBot](TGBot):`bot` - bot instance id
