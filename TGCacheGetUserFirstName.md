@@ -1,7 +1,7 @@
 **[TGCacheGetUserFirstName](TGCacheGetUserFirstName)**
 
 * **Description**
-    > Function to get first name from active cache.
+    > Function to get first name of user invoked an update,from active cache.
 
 * **Parameters**
     * `str[]` - array to store chat title 
@@ -19,4 +19,4 @@
 	}
 	```
 * **Notes**
-This function is only usable in callbacks.
+    > This function is only usable in callbacks.
