@@ -5,7 +5,7 @@
   
   * Returns
     * if successfully connected an integer with tag `TGBot` representing index of bot instance in plugin memory
-    * if failed INVALID_BOT_ID is returned
+    * if failed INVALID_BOT_ID
 
   * Example
     ```Pawn
