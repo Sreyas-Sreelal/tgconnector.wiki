@@ -10,8 +10,8 @@
     * `size` - size of title
 
 * **Returns**
-    *  On success -  Number of members in the chat
-    *  On failure - `-1`
+    *  On success - `1`
+    *  On failure - `0`
 
 * **Example**
 	```Pawn
