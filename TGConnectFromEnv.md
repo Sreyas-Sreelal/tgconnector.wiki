@@ -1,4 +1,4 @@
-* **[TGBot](TGBot):[TGConnectFromEnv](TGConnectFromEnv)(const variable[])**
+* **[TGConnectFromEnv](TGConnectFromEnv)**
   
   * **Parameters**
     * `const variable[]` - environment variable name as string literal
