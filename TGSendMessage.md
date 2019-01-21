@@ -17,7 +17,7 @@
 	new TGChatId:chatid[] = "562896556";//replace with your chatid
 
 	TGSendMessage(
-		g_bot,
+		bot,
 		chatid,
 		"`markdown text` ***bold*** _italic_ 123",
 		.parse_mode=MARKDOWN,
