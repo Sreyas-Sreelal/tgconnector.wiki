@@ -2,8 +2,8 @@
 * **Description**
     > Function to get the number of members in a chat
 * **Parameters**
-    * [TGBot](TGBot):bot - bot instance id
-    * [TGChatId](TGChatId):chatid[] - id of chat
+    * [TGBot](TGBot):`bot` - bot instance id
+    * [TGChatId](TGChatId):`chatid[]` - id of chat
 * **Returns**
     *  On success -  Number of members in the chat
     *  On failure - `-1`
