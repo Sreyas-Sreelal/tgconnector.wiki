@@ -9,7 +9,7 @@
     * [TGParseMode](TGParseMode):`parse_mode` - (optional) parse the message in specified format before editing
 
 * **Example**
-```Pawn
+    ```Pawn
 	new TGBot:bot = TGConnect("your_bot_token_here");
 	new TGChatId:chatid[] = "562896556";
 
@@ -28,7 +28,7 @@
 		TGEditMessage(bot,chatid,messageid,"***edited message***",.parse_mode=MARKDOWN);
 		return 1;
 	}
-```
+    ```
 * **Notes**
     
     > Bot can only edit it's own message
