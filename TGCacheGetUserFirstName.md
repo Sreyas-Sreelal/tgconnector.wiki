@@ -4,7 +4,7 @@
     > Function to get first name of user invoked an update,from active cache.
 
 * **Parameters**
-    * `str[]` - array to store chat title 
+    * `str[]` - array to store first name 
     * `size` - size of title
 
 * **Returns**
