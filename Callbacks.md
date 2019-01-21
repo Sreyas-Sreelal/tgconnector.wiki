@@ -1,3 +1,3 @@
-* **OnTGMessage**
-* **OnTgUserJoined**
-* **OnTgUserLeft**
+* [**OnTGMessage**](OnTGMessage)
+* [**OnTgUserJoined**](OnTgUserJoined)
+* [**OnTgUserLeft**](OnTgUserLeft)
