@@ -1,29 +1,29 @@
 ## Basic
 
-* TGConnect
-* TGConnectFromEnv
-* TGSendMessage
-* TGDeleteMessage
-* TGEditMessage
+* **TGConnect**
+* **TGConnectFromEnv**
+* **TGSendMessage**
+* **TGDeleteMessage**
+* **TGEditMessage**
 
 ## User
 
-* TGGetUserChatStatus
-* TGGetUserNameFromId
-* TGGetDisplayNameFromId
+* **TGGetUserChatStatus**
+* **TGGetUserNameFromId**
+* **TGGetDisplayNameFromId**
 
 ## Chat 
 
-* TGGetChatMembersCount
-* TGGetChatTitle
-* TGGetChatDescription
+* **TGGetChatMembersCount**
+* **TGGetChatTitle**
+* **TGGetChatDescription**
 
 ## Cache
 
-* TGCacheGetUserFirstName
-* TGCacheGetUserLastName
-* TGCacheGetUserName
-* TGCacheGetChatName
-* TGCacheGetChatType
-* TGCacheGetChatId
-* TGCacheGetMessage
+* **TGCacheGetUserFirstName**
+* **TGCacheGetUserLastName**
+* **TGCacheGetUserName**
+* **TGCacheGetChatName**
+* **TGCacheGetChatType**
+* **TGCacheGetChatId**
+* **TGCacheGetMessage**
