@@ -4,7 +4,7 @@
     > Function to get type of chat in which an update occured,from active cache.
 
 * **Parameters**
-    * `str[]` - array to store chat name
+    * `str[]` - array to store chat type
     * `size` - size of title
 
 * **Returns**
