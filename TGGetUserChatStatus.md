@@ -10,3 +10,11 @@
 
 * **Returns**
     *  One of the constant in [TGUserStatus](TGUserStatus)
+
+* **Example**
+	```Pawn
+        new TGBot:bot = TGConnect("your_bot_token_here");
+	new TGChatId:chatid[] = "562896556";
+	new TGUser:userid = 562896556;
+	new TGUserStatus:status = TGGetUserChatStatus(g_bot,userid,chatid);
+        ```
