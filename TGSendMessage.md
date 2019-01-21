@@ -13,5 +13,21 @@
   
   * **Example**
     ```Pawn
-     new TGBot:bot = TGConnect("your_bot_token_here");
+	new TGBot:bot = TGConnect("your_bot_token_here");
+	new TGChatId:chatid[] = "562896556";//replace with your chatid
+
+	TGSendMessage(
+		g_bot,
+		chatid,
+		"`markdown text` ***bold*** _italic_ 123",
+		.parse_mode=MARKDOWN,
+		.callback="SendingMessage"
+	);
+
+	forward SendingMessage(TGBot:bot,TGMessage:messageid);
+	public SendingMessage(TGBot:bot,TGMessage:messageid) {
+		//bot is bot instance
+		//messageid is send message' id
+		return 1;
+	}
     ```
