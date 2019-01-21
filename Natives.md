@@ -1,29 +1,29 @@
 ## Basic
 
-* **TGConnect**
-* **TGConnectFromEnv**
-* **TGSendMessage**
-* **TGDeleteMessage**
-* **TGEditMessage**
+* [**TGConnect**](TGConnect)
+* [**TGConnectFromEnv**](TGConnectFromEnv)
+* [**TGSendMessage**](TGSendMessage)
+* [**TGDeleteMessage**](TGDeleteMessage)
+* [**TGEditMessage**](TGEditMessage)
 
 ## User
 
-* **TGGetUserChatStatus**
-* **TGGetUserNameFromId**
-* **TGGetDisplayNameFromId**
+* [**TGGetUserChatStatus**](TGGetUserChatStatus)
+* [**TGGetUserNameFromId**](TGGetUserNameFromId)
+* [**TGGetDisplayNameFromId**](TGGetDisplayNameFromId)
 
 ## Chat 
 
-* **TGGetChatMembersCount**
-* **TGGetChatTitle**
-* **TGGetChatDescription**
+* [**TGGetChatMembersCount**](TGGetChatMembersCount)
+* [**TGGetChatTitle**](TGGetChatTitle)
+* [**TGGetChatDescription**](TGGetChatDescription)
 
 ## Cache
 
-* **TGCacheGetUserFirstName**
-* **TGCacheGetUserLastName**
-* **TGCacheGetUserName**
-* **TGCacheGetChatName**
-* **TGCacheGetChatType**
-* **TGCacheGetChatId**
-* **TGCacheGetMessage**
+* [**TGCacheGetUserFirstName**](TGCacheGetUserFirstName)
+* [**TGCacheGetUserLastName**](TGCacheGetUserLastName)
+* [**TGCacheGetUserName**](TGCacheGetUserName)
+* [**TGCacheGetChatName**](TGCacheGetChatName)
+* [**TGCacheGetChatType**](TGCacheGetChatType)
+* [**TGCacheGetChatId**](TGCacheGetChatId)
+* [**TGCacheGetMessage**](TGCacheGetMessage)
