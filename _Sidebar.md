@@ -5,3 +5,6 @@
   * [Chat](Natives#chat)
   * [Cache](Natives#cache)
 * [Callbacks](Callbacks)
+* [Definitions](Definitions)
+* [Enum](Enum)
+* [Tags](Tags)
