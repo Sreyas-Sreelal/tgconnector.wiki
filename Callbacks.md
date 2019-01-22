@@ -1,5 +1,5 @@
 **Callbacks**
 * [**OnTGMessage**](OnTGMessage)
 * [**OnTGChannelPost**](OnTGChannelPost)
-* [**OnTGUserJoined**](OnTgUserJoined)
-* [**OnTGUserLeft**](OnTgUserLeft)
+* [**OnTGUserJoined**](OnTGUserJoined)
+* [**OnTGUserLeft**](OnTGUserLeft)
